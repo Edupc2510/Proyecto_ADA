@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="proyectoADA.vcxproj" Id="ad4e93b0-184a-4d2b-a8ea-68cbb5c53f4b" />
+</Solution>
